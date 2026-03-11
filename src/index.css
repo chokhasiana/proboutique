@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+}
+
+.theme-industrial {
+  --bg: #0a0a0a;
+  --fg: #ffffff;
+  --accent: #f27d26;
+  --muted: #262626;
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+.theme-minimalist {
+  --bg: #f5f2ed;
+  --fg: #1a1a1a;
+  --accent: #5a5a40;
+  --muted: #e5e5e5;
+  --border: rgba(0, 0, 0, 0.1);
+}
+
+.theme-obsidian {
+  --bg: #000000;
+  --fg: #ffffff;
+  --accent: #d4af37; /* Gold */
+  --muted: #111111;
+  --border: rgba(212, 175, 55, 0.2);
+}
+
+.theme-ivory {
+  --bg: #fffcf5;
+  --fg: #2c2c2c;
+  --accent: #c5b358; /* Champagne */
+  --muted: #f9f6f0;
+  --border: rgba(197, 179, 88, 0.2);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
